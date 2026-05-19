@@ -1,9 +1,6 @@
 ---
 name: decision-route
 description: Use when the user is trying to make a decision and asks for help structuring it; when the user has stated multiple options and needs a recommendation; when the user says they're "stuck choosing between" things; or when explicitly invoked via /decision-route. Routes the decision into one of three tiers (assistant recommends / cross-LLM council brief / considerations-only) and produces output in the matching format. Skip for trivial decisions (variable names, colors, file paths) and for decisions the user has already made.
-version: 1.0.0
-license: MIT
-author: James Farias
 ---
 
 # Skill: Decision Route
