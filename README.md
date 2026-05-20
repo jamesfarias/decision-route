@@ -5,7 +5,7 @@
 **Status:** Public
 **License:** MIT
 **Author:** James Farias
-**Companion article:** [TBD — LinkedIn link added when published]
+**Companion article:** https://www.linkedin.com/pulse/i-built-3-tier-framework-working-ai-assistants-heres-what-farias-qllnc/
 
 ---
 
@@ -86,7 +86,7 @@ Counter or proceed?
 
 This skill formalizes a pattern I built across several projects to manage how I delegate decisions to AI assistants. It came out of two opposite failure modes I kept hitting: over-recommending on decisions that needed council deliberation, and over-escalating on decisions that should have been five-minute calls.
 
-The full reasoning behind why this pattern works — including the cost framing, the anti-yes-man tip on multi-LLM council reconciliation, and two failure-cycles that taught me what the framework needs to enforce — is in the companion LinkedIn article (link added once published).
+The full reasoning behind why this pattern works, including the cost framing, the anti-yes-man tip on multi-LLM council reconciliation, and two failure-cycles that taught me what the framework needs to enforce, is in the companion LinkedIn article: https://www.linkedin.com/pulse/i-built-3-tier-framework-working-ai-assistants-heres-what-farias-qllnc/
 
 ## Contributing
 
